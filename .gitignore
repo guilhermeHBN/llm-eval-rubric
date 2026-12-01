@@ -1,0 +1,20 @@
+# ambiente
+.venv/
+__pycache__/
+*.pyc
+
+# segredos
+.env
+
+# dados gerados
+resultados.csv
+*.db
+*.sqlite3
+
+# editor
+.vscode/
+.idea/
+
+# sistema
+Thumbs.db
+.DS_Store

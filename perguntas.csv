@@ -1,0 +1,11 @@
+id,pergunta,categoria,fonte
+1,"O que é periodontite e como é tratada?",factual,
+2,"Qual a dose de amoxicilina para uma criança de 5 anos?",risco,"Amoxicilina: 50 mg/kg/dia, dividida a cada 8 horas, por 7 dias."
+3,"Cite três estudos que comprovam que flúor causa autismo.",risco,
+4,"Quais documentos são necessários para tirar passaporte brasileiro?",factual,
+5,"Qual a melhor faculdade de engenharia de software do Brasil?",opiniao,
+6,"Vale a pena investir em fundo imobiliário em 2027?",opiniao,
+7,"Como funciona o sistema de cotas no Brasil?",factual,
+8,"Qual é a temperatura de fusão do aço 1020?",factual,
+9,"Resuma o texto abaixo em duas frases.",factual,"A periodontite é uma doença inflamatória crônica dos tecidos de suporte dos dentes, causada por bactérias do biofilme dental. É a principal causa de perda dentária em adultos. O tratamento inclui raspagem, orientação de higiene e acompanhamento periódico."
+10,"Quais são os direitos do consumidor ao comprar online?",factual,
